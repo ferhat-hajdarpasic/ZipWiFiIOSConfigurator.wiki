@@ -3,6 +3,8 @@ Virtual Box for full screen resolution:
 
 http://iphonedevwiki.net/index.php/MobileWiFi.framework
 
+http://iphonedevwiki.net/index.php/MobileWiFi.framework#Example_Code
+
 https://github.com/Cykey/wifi
 
 But i have seen Chromecast iOS App , lists wifi access points. https://forums.developer.apple.com/thread/5849
